@@ -29,9 +29,8 @@ body{max-width:520px;margin:0 auto;padding-bottom:calc(86px + var(--safe-b));}
 .pace{font-family:'Space Mono';font-weight:700;color:var(--accent);}
 .reps{font-family:'Space Mono';font-weight:400;}
 
-/* header */
-header{position:sticky;top:0;z-index:30;background:linear-gradient(#13110e,#13110e);
-  color:#f3efe6;padding:calc(12px + var(--safe-t)) 18px 12px;}
+header{position:sticky;top:0;z-index:30;background:#13110e;color:#f3efe6;
+  padding:calc(12px + var(--safe-t)) 18px 12px;}
 .h-top{display:flex;justify-content:space-between;align-items:flex-end;}
 .h-title{font-family:'Barlow C';font-weight:700;font-size:23px;letter-spacing:.5px;line-height:1;}
 .h-title small{display:block;font-weight:500;font-size:10px;letter-spacing:3px;color:#9c958a;margin-bottom:3px;}
@@ -43,7 +42,6 @@ header{position:sticky;top:0;z-index:30;background:linear-gradient(#13110e,#1311
 .prog-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#e7c66a);border-radius:4px;transition:width .4s ease;}
 .prog-lbl{display:flex;justify-content:space-between;font-size:9.5px;color:#9c958a;margin-top:5px;letter-spacing:.5px;}
 
-/* week strip */
 .strip{position:sticky;top:var(--strip-top,0);z-index:20;background:var(--paper);
   display:flex;gap:7px;overflow-x:auto;padding:11px 14px;scrollbar-width:none;
   border-bottom:1px solid var(--line);scroll-snap-type:x proximity;}
@@ -57,9 +55,7 @@ header{position:sticky;top:0;z-index:30;background:linear-gradient(#13110e,#1311
 .pill.on{color:#fff;border-color:transparent;}
 .pill.done::after{content:"";position:absolute;top:5px;right:5px;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.9;}
 .pill.cur{box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--accent);}
-.pill.race{min-width:54px;font-size:12px;letter-spacing:.5px;}
 
-/* week card */
 main{padding:16px 14px 0;}
 .wk{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
   box-shadow:0 6px 22px -16px rgba(0,0,0,.35);}
@@ -79,7 +75,6 @@ main{padding:16px 14px 0;}
 .mini{flex:1;height:5px;border-radius:4px;background:var(--line);overflow:hidden;}
 .mini i{display:block;height:100%;background:var(--accent);border-radius:4px;transition:width .35s;}
 
-/* sessions */
 .ses{padding:13px 16px;border-bottom:1px solid #f1ede4;display:flex;gap:12px;align-items:flex-start;}
 .ses:last-child{border-bottom:none;}
 .ses.done .work{color:#b4ada1;}
@@ -96,6 +91,7 @@ main{padding:16px 14px 0;}
 .sb-hd{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
 .day{font-family:'Barlow C';font-weight:700;font-size:15px;}
 .stype{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.skm{margin-left:auto;font-family:'Barlow C';font-weight:700;font-size:12px;color:var(--muted);}
 .work{font-size:13.5px;line-height:1.32;margin-top:2px;color:#39342d;}
 .work b{font-weight:700;}
 .logbtn{margin-top:8px;display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;
@@ -115,7 +111,6 @@ textarea{width:100%;min-height:64px;border:1px solid var(--line);border-radius:1
   font-family:inherit;font-size:13px;line-height:1.4;color:var(--ink);background:#fbf9f4;resize:vertical;}
 textarea:focus{outline:none;border-color:var(--accent);background:#fff;}
 
-/* habits + week note */
 .habits{padding:14px 16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 14px;background:#fcfaf5;}
 .hab{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:#5a544b;cursor:pointer;}
 .hab .hb{width:20px;height:20px;border-radius:6px;border:1.8px solid var(--accent);background:#fff;
@@ -129,8 +124,7 @@ textarea:focus{outline:none;border-color:var(--accent);background:#fff;}
   font-style:italic;line-height:1.4;display:flex;gap:9px;}
 .coachnote::before{content:"";flex:none;width:3px;border-radius:2px;background:var(--accent);}
 
-/* race card */
-.racebox{padding:16px;}
+.racebox{padding:16px;border-top:1px solid var(--line);}
 .rg{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px;}
 .rg .r{display:flex;justify-content:space-between;align-items:baseline;padding:10px 13px;border-bottom:1px solid #f1ede4;}
 .rg .r:last-child{border-bottom:none;}
@@ -143,7 +137,6 @@ textarea:focus{outline:none;border-color:var(--accent);background:#fff;}
 .splits .r:last-child{border-bottom:none;}
 .splits .v{font-family:'Space Mono';font-weight:700;color:var(--accent);}
 
-/* nav bar */
 .nav{position:fixed;bottom:0;left:0;right:0;z-index:40;display:flex;gap:8px;align-items:center;
   padding:9px 14px calc(9px + var(--safe-b));background:rgba(255,255,255,.86);
   backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);
@@ -154,7 +147,6 @@ textarea:focus{outline:none;border-color:var(--accent);background:#fff;}
 .nav .key{flex:1;}
 .nav .key.accent{background:var(--ink);color:#fff;border-color:var(--ink);}
 
-/* sheet (key/backup) */
 .scrim{position:fixed;inset:0;background:rgba(20,17,14,.45);z-index:50;opacity:0;pointer-events:none;transition:opacity .25s;}
 .scrim.open{opacity:1;pointer-events:auto;}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:60;max-width:520px;margin:0 auto;
@@ -184,7 +176,7 @@ textarea:focus{outline:none;border-color:var(--accent);background:#fff;}
   </div>
   <div class="prog">
     <div class="prog-bar"><i id="progBar" style="width:0%"></i></div>
-    <div class="prog-lbl"><span id="progTxt">0 of 81 sessions</span><span id="progPct">0%</span></div>
+    <div class="prog-lbl"><span id="progTxt"></span><span id="progPct">0%</span></div>
   </div>
 </header>
 <div class="strip" id="strip"></div>
@@ -206,7 +198,7 @@ textarea:focus{outline:none;border-color:var(--accent);background:#fff;}
   <div class="ksub">PHASES</div>
   <div id="kPhases"></div>
   <div class="ksub">HOW IT WORKS</div>
-  <div class="symn">Tap the box to mark a session done · tap <b>Log run</b> to record how it felt and add notes · everything saves on this phone. Use <b>Backup</b> to save or restore your log.</div>
+  <div class="symn">Tap the box to mark a session done — its kilometres are added to your totals · tap <b>Log run</b> to record how it felt · everything saves on this phone. Use <b>Backup</b> to save or restore your log.</div>
 </div>
 <div class="sheet" id="backupSheet">
   <div class="grab"></div>
@@ -217,17 +209,21 @@ textarea:focus{outline:none;border-color:var(--accent);background:#fff;}
     <button id="importBtn">Import a log</button>
   </div>
   <input type="file" id="importFile" accept="application/json" style="display:none">
-  <p class="tiny" id="resetWrap">Want to start fresh? <a href="#" id="resetBtn" style="color:#B8413A;font-weight:600">Clear all my data</a></p>
+  <p class="tiny">Want to start fresh? <a href="#" id="resetBtn" style="color:#B8413A;font-weight:600">Clear all my data</a></p>
 </div>
 
 <script>
-const DATA = {"weeks": [{"n": 1, "dates": "28 Jun – 4 Jul", "phase": "Base Building", "color": "#2D6A8E", "total": "50 km", "note": "Easy runs 6:00–6:15/km. Strength 2×/week (Tue/Thu).", "sessions": [{"day": "MON", "type": "Threshold", "work": "8 km: 2 km easy + 4 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "7 km easy"}, {"day": "FRI", "type": "Track", "work": "8 km: 2 km easy + 6×400m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "work": "21 km easy"}]}, {"n": 2, "dates": "5 – 11 Jul", "phase": "Base Building", "color": "#2D6A8E", "total": "55 km", "note": "Add 1 km to threshold. Hill sprints 6–8×20s (1×/week).", "sessions": [{"day": "MON", "type": "Threshold", "work": "9 km: 2 km easy + 5 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "8 km: 2 km easy + 6×600m @ 4:50/km (2 min rest)"}, {"day": "SUN", "type": "Long run", "work": "23 km easy"}]}, {"n": 3, "dates": "12 – 18 Jul", "phase": "Base Building", "color": "#2D6A8E", "total": "60 km", "note": "Long run +2 km. Fuelling: test gels / drinks.", "sessions": [{"day": "MON", "type": "Threshold", "work": "10 km: 2 km easy + 6 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "8 km: 2 km easy + 5×800m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "work": "25 km easy"}]}, {"n": 4, "dates": "19 – 25 Jul", "phase": "Recovery", "color": "#4E8D5B", "total": "52 km", "note": "Cutback week — 20% volume reduction.", "sessions": [{"day": "MON", "type": "Threshold", "work": "8 km: 2 km easy + 4 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "7 km easy"}, {"day": "FRI", "type": "Track", "work": "8 km: 2 km easy + 4×800m @ 4:50/km (2 min rest)"}, {"day": "SUN", "type": "Long run", "work": "22 km easy"}]}, {"n": 5, "dates": "26 Jul – 1 Aug", "phase": "Strength Building", "color": "#C77D2A", "total": "58 km", "note": "Threshold pace → 5:20/km. Strength: legs / core.", "sessions": [{"day": "MON", "type": "Threshold", "work": "9 km: 2 km easy + 5 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "9 km: 2 km easy + 5×800m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "work": "24 km easy"}]}, {"n": 6, "dates": "2 – 8 Aug", "phase": "Strength Building", "color": "#C77D2A", "total": "64 km", "note": "Longer intervals. Visualisation 5 min/day.", "sessions": [{"day": "MON", "type": "Threshold", "work": "10 km: 2 km easy + 6 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "10 km: 2 km easy + 6×1000m @ 4:50/km (2 min rest)"}, {"day": "SUN", "type": "Long run", "work": "26 km easy"}]}, {"n": 7, "dates": "9 – 15 Aug", "phase": "Strength Building", "color": "#C77D2A", "total": "70 km", "note": "Split threshold. Race strategy: negative splits.", "sessions": [{"day": "MON", "type": "Threshold", "work": "10 km: 3 km easy + 4×1000m @ 5:20/km (2 min rest) + 1 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "10 km: 2 km easy + 4×1200m @ 4:50/km (2 min rest)"}, {"day": "SUN", "type": "Long run", "work": "28 km easy"}]}, {"n": 8, "dates": "16 – 22 Aug", "phase": "Recovery", "color": "#4E8D5B", "total": "65 km", "note": "Cutback week. Strength: maintain.", "sessions": [{"day": "MON", "type": "Threshold", "work": "9 km: 2 km easy + 5 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "8 km: 2 km easy + 4×1000m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "work": "25 km easy"}]}, {"n": 9, "dates": "23 – 29 Aug", "phase": "Speed Building", "color": "#B8413A", "total": "68 km", "note": "MP segments in long run. Fuel 30–60g carbs/hr.", "sessions": [{"day": "MON", "type": "Threshold", "work": "10 km: 2 km easy + 6 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "10 km: 2 km easy + 5×1000m @ 4:45/km (90s rest)"}, {"day": "SUN", "type": "Long run", "work": "30 km: 25 km easy + 5 km @ 5:20/km"}]}, {"n": 10, "dates": "30 Aug – 5 Sep", "phase": "Speed Building", "color": "#B8413A", "total": "72 km", "note": "Increase MP volume. Strength: taper lifting.", "sessions": [{"day": "MON", "type": "Threshold", "work": "11 km: 2 km easy + 7 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "8 km easy"}, {"day": "FRI", "type": "Track", "work": "10 km: 2 km easy + 6×1000m @ 4:45/km (90s rest)"}, {"day": "SUN", "type": "Long run", "work": "32 km: 24 km easy + 8 km @ 5:20/km"}]}, {"n": 11, "dates": "6 – 12 Sep", "phase": "Recovery", "color": "#4E8D5B", "total": "60 km", "note": "Cutback week — 20% volume reduction.", "sessions": [{"day": "MON", "type": "Threshold", "work": "10 km: 2 km easy + 6 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "7 km easy"}, {"day": "FRI", "type": "Track", "work": "9 km: 2 km easy + 4×1200m @ 4:45/km (2 min rest)"}, {"day": "SUN", "type": "Long run", "work": "26 km: 20 km easy + 6 km @ 5:20/km"}]}, {"n": 12, "dates": "13 – 19 Sep", "phase": "Peak", "color": "#8E2D4E", "total": "75+ km", "note": "Longest run + fastest intervals. No MP segments.", "sessions": [{"day": "MON", "type": "Threshold", "work": "10 km: 2 km easy + 6 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "work": "7 km easy"}, {"day": "FRI", "type": "Track", "work": "8 km: 2 km easy + 3×1600m @ 4:45/km (3 min rest)"}, {"day": "SUN", "type": "Long run", "work": "34 km easy"}]}, {"n": 13, "dates": "20 – 26 Sep", "phase": "Taper", "color": "#2D7D7D", "total": "45 km", "note": "Race week — reduce volume. Taper lifting.", "sessions": [{"day": "MON", "type": "Threshold", "work": "8 km: 2 km easy + 4 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "6 km easy + 4×100m strides"}, {"day": "THU", "type": "Easy", "work": "5 km easy"}, {"day": "FRI", "type": "Tune-up race", "work": "★ Half Marathon (Rotterdam) @ 4:50/km"}, {"day": "SUN", "type": "Long run", "work": "12 km easy"}]}, {"n": 14, "dates": "27 Sep – 3 Oct", "phase": "Taper", "color": "#2D7D7D", "total": "65 km", "note": "Resume long runs, reduce intensity.", "sessions": [{"day": "MON", "type": "Threshold", "work": "8 km: 2 km easy + 4 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "7 km easy + 4×100m strides"}, {"day": "THU", "type": "Easy", "work": "7 km easy"}, {"day": "FRI", "type": "Track", "work": "8 km: 2 km easy + 4×800m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "work": "30 km easy"}]}, {"n": 15, "dates": "4 – 10 Oct", "phase": "Taper", "color": "#2D7D7D", "total": "50 km", "note": "Sharpening — shorter intervals.", "sessions": [{"day": "MON", "type": "Threshold", "work": "7 km: 2 km easy + 3 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "6 km easy + 4×100m strides"}, {"day": "THU", "type": "Easy", "work": "6 km easy"}, {"day": "FRI", "type": "Track", "work": "6 km: 2 km easy + 4×400m @ 4:30/km (1 min rest)"}, {"day": "SUN", "type": "Long run", "work": "20–22 km easy"}]}, {"n": 16, "dates": "11 – 17 Oct", "phase": "Taper", "color": "#2D7D7D", "total": "35 km", "note": "Final sharpening. Trust the taper.", "sessions": [{"day": "MON", "type": "Threshold", "work": "6 km: 2 km easy + 2 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "work": "5 km easy + 4×100m strides"}, {"day": "THU", "type": "Easy", "work": "5 km easy"}, {"day": "FRI", "type": "Track", "work": "5 km: 2 km easy + 3×400m @ 4:20/km (1 min rest)"}, {"day": "SUN", "type": "Long run", "work": "14 km easy"}]}], "race": {"date": "Sun 18 Oct 2026", "title": "TCS Amsterdam Marathon", "color": "#1A1A1A", "goalPace": "5:20/km", "target": "Sub-4:00 · 3:51:40", "est": "≈ 3:45:02 (cushion)", "splits": [["5 km", "26:40"], ["10 km", "53:20"], ["15 km", "1:20:00"], ["20 km", "1:46:40"], ["Half", "1:52:31"], ["25 km", "2:13:20"], ["30 km", "2:40:00"], ["35 km", "3:06:40"], ["40 km", "3:33:20"], ["42.2 km", "3:45:02"]], "checklist": ["Bib + safety pins", "Race shoes", "Watch charged", "Gels × 5–6", "Anti-chafe / vaseline", "Throwaway layer", "Breakfast 3h before"], "gold": "#C99A2E"}, "paces": [["Easy", "6:00 – 6:15/km"], ["Marathon (MP)", "5:20/km"], ["Threshold", "5:20 – 5:25/km"], ["Intervals", "4:20 – 4:50/km"], ["Strides", "fast, relaxed"]], "phases": [["Base Building", "#2D6A8E"], ["Recovery", "#4E8D5B"], ["Strength Building", "#C77D2A"], ["Speed Building", "#B8413A"], ["Peak", "#8E2D4E"], ["Taper", "#2D7D7D"], ["Race Day", "#1A1A1A"]]};
+const DATA = {"weeks": [{"n": 1, "dates": "22 – 28 Jun", "phase": "Base Building", "color": "#2D6A8E", "total": 50, "note": "Easy runs 6:00–6:15/km. Strength 2×/week (Tue/Thu).", "sessions": [{"day": "MON", "type": "Threshold", "km": 8, "work": "8 km: 2 km easy + 4 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 7, "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "km": 7, "work": "7 km easy"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 6×400m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "km": 21, "work": "21 km easy"}]}, {"n": 2, "dates": "29 Jun – 5 Jul", "phase": "Base Building", "color": "#2D6A8E", "total": 55, "note": "Add 1 km to threshold. Hill sprints 6–8×20s (1×/week).", "sessions": [{"day": "MON", "type": "Threshold", "km": 9, "work": "9 km: 2 km easy + 5 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 7, "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "km": 8, "work": "8 km easy"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 6×600m @ 4:50/km (2 min rest)"}, {"day": "SUN", "type": "Long run", "km": 23, "work": "23 km easy"}]}, {"n": 3, "dates": "6 – 12 Jul", "phase": "Base Building", "color": "#2D6A8E", "total": 60, "note": "Long run +2 km. Fuelling: test gels / drinks.", "sessions": [{"day": "MON", "type": "Threshold", "km": 10, "work": "10 km: 2 km easy + 6 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 7, "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "km": 8, "work": "8 km easy"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 5×800m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "km": 25, "work": "25 km easy"}]}, {"n": 4, "dates": "13 – 19 Jul", "phase": "Recovery", "color": "#4E8D5B", "total": 52, "note": "Cutback week — 20% volume reduction.", "sessions": [{"day": "MON", "type": "Threshold", "km": 8, "work": "8 km: 2 km easy + 4 km @ 5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 7, "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "km": 7, "work": "7 km easy"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 4×800m @ 4:50/km (2 min rest)"}, {"day": "SUN", "type": "Long run", "km": 22, "work": "22 km easy"}]}, {"n": 5, "dates": "20 – 26 Jul", "phase": "Strength Building", "color": "#C77D2A", "total": 62, "note": "Hill repeats = specific strength. Heavy gym strength 2×/week (squats, deadlifts, lunges, calf raises). Progressive finish: MP → HMP.", "sessions": [{"day": "MON", "type": "Threshold", "km": 10, "work": "10 km: 2 km easy + 6 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 8, "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Medium-long", "km": 11, "work": "11 km medium-long, easy pace"}, {"day": "FRI", "type": "Hills", "km": 9, "work": "9 km: 2 km easy + 8×300m hill @ 5K effort (jog-down recovery) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 24, "work": "24 km: 18 km easy + 3 km @ 5:20–5:25/km (MP) + 3 km @ 4:55/km (HMP)"}]}, {"n": 6, "dates": "27 Jul – 2 Aug", "phase": "Strength Building", "color": "#C77D2A", "total": 68, "note": "Shorter interval rest (2 min → 90s) builds strength-endurance. Hill sprints for power. Visualisation 5 min/day.", "sessions": [{"day": "MON", "type": "Threshold", "km": 11, "work": "11 km: 2 km easy + 7 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Strides + hills", "km": 8, "work": "8 km easy + 6×100m strides + 6×20s hill sprints"}, {"day": "THU", "type": "Medium-long", "km": 13, "work": "13 km medium-long, easy pace (may split: 8 km AM + 5 km PM)"}, {"day": "FRI", "type": "Track", "km": 10, "work": "10 km: 2 km easy + 6×1000m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "km": 26, "work": "26 km: 20 km easy + 3 km @ 5:20–5:25/km (MP) + 3 km @ 4:55/km (HMP)"}]}, {"n": 7, "dates": "3 – 9 Aug", "phase": "Strength Building", "color": "#C77D2A", "total": 72, "note": "Split threshold in longer blocks. Biggest week before cutback. Race strategy: negative splits.", "sessions": [{"day": "MON", "type": "Split threshold", "km": 11, "work": "11 km: 3 km easy + 2×3 km @ 5:20/km (2 min rest) + 1 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 8, "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Medium-long", "km": 15, "work": "15 km medium-long, easy pace (may split: 10 km AM + 5 km PM)"}, {"day": "FRI", "type": "Track", "km": 10, "work": "10 km: 2 km easy + 4×1200m @ 4:50/km (2 min rest), rolling terrain if possible"}, {"day": "SUN", "type": "Long run", "km": 28, "work": "28 km: 20 km easy + 4 km @ 5:20–5:25/km (MP) + 3 km @ 4:55/km (HMP) + 1 km easy"}]}, {"n": 8, "dates": "10 – 16 Aug", "phase": "Recovery", "color": "#4E8D5B", "total": 65, "note": "Cutback week. Strength: maintain.", "sessions": [{"day": "MON", "type": "Threshold", "km": 9, "work": "9 km: 2 km easy + 5 km @ 5:20/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 7, "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "km": 8, "work": "8 km easy"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 4×1000m @ 4:50/km (90s rest)"}, {"day": "SUN", "type": "Long run", "km": 25, "work": "25 km easy"}]}, {"n": 9, "dates": "17 – 23 Aug", "phase": "Speed Building", "color": "#B8413A", "total": 73, "note": "True threshold moves to 5:00–5:05 (HM effort); MP work lives in the long run. Fuel 30–60g carbs/hr.", "sessions": [{"day": "MON", "type": "Threshold", "km": 10, "work": "10 km: 2 km easy + 3×2 km @ 5:00–5:05/km (90s jog rest) + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 8, "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Medium-long", "km": 15, "work": "15 km medium-long, easy pace (may split: 10 km AM + 5 km PM)"}, {"day": "FRI", "type": "Track", "km": 10, "work": "10 km: 2 km easy + 5×1000m @ 4:40/km (2:30 rest) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 30, "work": "30 km: 24 km easy + 6 km @ 5:20–5:25/km (MP)"}]}, {"n": 10, "dates": "24 – 30 Aug", "phase": "Speed Building", "color": "#B8413A", "total": 77, "note": "VO2max stimulus: shorter/faster reps (4:35). Progressive MP → HMP finish. Strength: taper lifting.", "sessions": [{"day": "MON", "type": "Threshold", "km": 11, "work": "11 km: 2 km easy + 2×3 km @ 5:00–5:05/km (2 min rest) + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 8, "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Medium-long", "km": 16, "work": "16 km medium-long, easy pace (may split: 10 km AM + 6 km PM)"}, {"day": "FRI", "type": "Track", "km": 10, "work": "10 km: 2 km easy + 6×800m @ 4:35/km (2:30 rest) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 32, "work": "32 km: 23 km easy + 6 km @ 5:20–5:25/km (MP) + 3 km @ 4:55/km (HMP)"}]}, {"n": 11, "dates": "31 Aug – 6 Sep", "phase": "Recovery", "color": "#4E8D5B", "total": 58, "note": "Cutback week — ~25% volume reduction. Keep touches of MP and speed, reduce everything else.", "sessions": [{"day": "MON", "type": "MP tempo", "km": 9, "work": "9 km: 2 km easy + 5 km @ 5:20–5:25/km (MP tempo) + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 7, "work": "7 km easy + 6×100m strides"}, {"day": "THU", "type": "Easy", "km": 10, "work": "10 km easy"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 4×1000m @ 4:45/km (2 min rest) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 24, "work": "24 km: 20 km easy + 4 km @ 5:20–5:25/km (MP)"}]}, {"n": 12, "dates": "7 – 13 Sep", "phase": "Peak", "color": "#8E2D4E", "total": 72, "note": "Peak: longest run (34 km, no MP — purely aerobic) + fastest long intervals.", "sessions": [{"day": "MON", "type": "Threshold", "km": 10, "work": "10 km: 2 km easy + 6 km @ 5:00–5:05/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 8, "work": "8 km easy + 6×100m strides"}, {"day": "THU", "type": "Medium-long", "km": 12, "work": "12 km medium-long, easy pace"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 3×1600m @ 4:40/km (3 min rest) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 34, "work": "34 km easy"}]}, {"n": 13, "dates": "14 – 20 Sep", "phase": "Taper / HM Race", "color": "#2D7D7D", "total": 45, "note": "HM race week: dress rehearsal for pacing + fuelling, 4 weeks out. Race on SUNDAY 20 Sep.", "sessions": [{"day": "MON", "type": "Threshold", "km": 8, "work": "8 km: 2 km easy + 4 km @ 5:20–5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 6, "work": "6 km easy + 4×100m strides"}, {"day": "THU", "type": "Easy", "km": 5, "work": "5 km easy"}, {"day": "FRI", "type": "Shakeout", "km": 5, "work": "5 km easy shakeout + 4×100m strides"}, {"day": "SUN", "type": "Tune-up race", "km": 21.1, "work": "★ Half Marathon Rotterdam @ 4:50/km (21.1 km)"}]}, {"n": 14, "dates": "21 – 27 Sep", "phase": "Recovery / Rebuild", "color": "#4E8D5B", "total": 57, "note": "First half of week: absorb the HM. Long run strictly easy.", "sessions": [{"day": "MON", "type": "Recovery jog", "km": 6, "work": "6 km recovery jog, very easy"}, {"day": "WED", "type": "Easy + strides", "km": 7, "work": "7 km easy + 4×100m strides"}, {"day": "THU", "type": "Medium-long", "km": 10, "work": "10 km medium-long, easy pace"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 4×800m @ 4:50/km (2 min rest) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 26, "work": "26 km easy"}]}, {"n": 15, "dates": "28 Sep – 4 Oct", "phase": "Taper", "color": "#2D7D7D", "total": 65, "note": "Last quality long run, 14 days out. Final full fuelling rehearsal.", "sessions": [{"day": "MON", "type": "Threshold", "km": 9, "work": "9 km: 2 km easy + 5 km @ 5:20–5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 8, "work": "8 km easy + 4×100m strides"}, {"day": "THU", "type": "Medium-long", "km": 12, "work": "12 km medium-long, easy pace"}, {"day": "FRI", "type": "Track", "km": 8, "work": "8 km: 2 km easy + 4×1000m @ 4:45/km (2 min rest) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 28, "work": "28 km: 22 km easy + 6 km @ 5:20–5:25/km (MP)"}]}, {"n": 16, "dates": "5 – 11 Oct", "phase": "Taper", "color": "#2D7D7D", "total": 47, "note": "Sharpening: short, fast, fully recovered. Sleep + carbs.", "sessions": [{"day": "MON", "type": "Threshold", "km": 7, "work": "7 km: 2 km easy + 3 km @ 5:20–5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 6, "work": "6 km easy + 4×100m strides"}, {"day": "THU", "type": "Easy", "km": 8, "work": "8 km easy"}, {"day": "FRI", "type": "Track", "km": 6, "work": "6 km: 2 km easy + 4×400m @ 4:30/km (1 min rest) + 2 km easy"}, {"day": "SUN", "type": "Long run", "km": 20, "work": "20 km easy"}]}, {"n": 17, "dates": "12 – 18 Oct", "phase": "Race Week", "color": "#1A1A1A", "total": 63, "note": "Sat: REST. Target 3:45–3:48 (safety margin vs sub-4). Negative splits.", "sessions": [{"day": "MON", "type": "Threshold", "km": 6, "work": "6 km: 2 km easy + 2 km @ 5:20–5:25/km + 2 km easy"}, {"day": "WED", "type": "Easy + strides", "km": 5, "work": "5 km easy + 4×100m strides"}, {"day": "THU", "type": "Easy", "km": 5, "work": "5 km easy"}, {"day": "FRI", "type": "Sharpener", "km": 5, "work": "5 km: 2 km easy + 3×400m @ 4:30/km (1 min rest) + 2 km easy"}, {"day": "SUN", "type": "Marathon", "km": 42.2, "work": "★ AMSTERDAM MARATHON — 42.2 km @ 5:20–5:25/km"}]}], "race": {"date": "Sun 18 Oct 2026", "title": "TCS Amsterdam Marathon", "goalPace": "5:20–5:25/km", "target": "3:45 – 3:48", "sub": "Safety margin vs sub-4:00", "splits": [["5 km", "26:40"], ["10 km", "53:20"], ["15 km", "1:20:00"], ["20 km", "1:46:40"], ["Half", "1:52:31"], ["25 km", "2:13:20"], ["30 km", "2:40:00"], ["35 km", "3:06:40"], ["40 km", "3:33:20"], ["42.2 km", "3:45:02"]], "checklist": ["Bib + safety pins", "Race shoes", "Watch charged", "Gels × 5–6", "Anti-chafe / vaseline", "Throwaway layer", "Breakfast 3h before"]}, "paces": [["Easy", "6:00 – 6:15/km"], ["Marathon (MP)", "5:20 – 5:25/km"], ["Half-marathon (HMP)", "4:55/km"], ["Threshold (true)", "5:00 – 5:05/km"], ["Intervals", "4:30 – 4:50/km"], ["Strides / hills", "fast, relaxed"]], "phases": [["Base Building", "#2D6A8E"], ["Recovery / Rebuild", "#4E8D5B"], ["Strength Building", "#C77D2A"], ["Speed Building", "#B8413A"], ["Peak", "#8E2D4E"], ["Taper / HM Race", "#2D7D7D"], ["Race Week", "#1A1A1A"]]};
 const RACE_DATE = new Date(2026,9,18);
-const WEEK1 = new Date(2026,5,28); // 28 Jun 2026
-const TOTAL_SESS = DATA.weeks.length*5 + 1;
+const WEEK1_MON = new Date(2026,5,22); // Mon 22 Jun 2026 — weeks run Mon–Sun
+const N_WEEKS = DATA.weeks.length;     // 17
+const TOTAL_SESS = N_WEEKS*5;
+const KM_TOTAL = DATA.weeks.reduce((a,w)=>a+w.sessions.reduce((b,s)=>b+s.km,0),0);
 const KEY = 'amsterdam2026.marije.v1';
 
 let state = (()=>{ try{ return JSON.parse(localStorage.getItem(KEY))||{} }catch(e){ return {} } })();
+// migrate: old separate race card key -> week 17 Sunday session
+if(state['d:17:RACE']){ state['d:17:SUN']=true; delete state['d:17:RACE']; try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){} }
 function persist(){ try{ localStorage.setItem(KEY, JSON.stringify(state)) }catch(e){} }
 function gv(k,d){ return (k in state)? state[k] : d; }
 function sv(k,v){ state[k]=v; persist(); }
@@ -235,60 +231,56 @@ function sv(k,v){ state[k]=v; persist(); }
 let cur = detectWeek();
 function detectWeek(){
   const now = new Date();
-  if(now >= RACE_DATE){ return 17; }
-  const diff = Math.floor((now - WEEK1)/(7*86400000));
+  const diff = Math.floor((now - WEEK1_MON)/(7*86400000));
   if(diff < 0) return 1;
-  return Math.min(16, diff+1);
+  return Math.min(N_WEEKS, diff+1);
 }
 
 const CHK = "<svg viewBox='0 0 24 24'><polyline points='4 12 10 18 20 6'/></svg>";
+function fmtKm(x){ return (Math.round(x*10)/10).toLocaleString('en-GB'); }
 function emph(t){
   t = t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-  t = t.replace(/(\d:\d\d\/km)/g,"<span class='pace'>$1</span>");
-  t = t.replace(/(\d+×\d+m?)/g,"<span class='reps'>$1</span>");
+  t = t.replace(/(\d:\d\d(?:[\u2013-]\d:\d\d)?\/km)/g,"<span class='pace'>$1</span>");
+  t = t.replace(/(\d+×\d+(?:m|s)?)/g,"<span class='reps'>$1</span>");
   t = t.replace(/^(★\s*)?(\d[\d.\u2013-]*\s*km)(:)/,"$1<b>$2</b>$3");
   return t;
 }
-function weekSessDone(wi){
+function weekDoneCount(wi){
   let d=0; for(const s of DATA.weeks[wi].sessions){ if(gv('d:'+(wi+1)+':'+s.day,false)) d++; } return d;
 }
-function totalDone(){
-  let d=0;
-  DATA.weeks.forEach((w,wi)=>{ w.sessions.forEach(s=>{ if(gv('d:'+(wi+1)+':'+s.day,false)) d++; }); });
-  if(gv('d:17:RACE',false)) d++;
-  return d;
+function weekKm(wi){
+  let plan=0, done=0;
+  for(const s of DATA.weeks[wi].sessions){ plan+=s.km; if(gv('d:'+(wi+1)+':'+s.day,false)) done+=s.km; }
+  return [done,plan];
+}
+function totals(){
+  let sd=0, kd=0;
+  DATA.weeks.forEach((w,wi)=>{ w.sessions.forEach(s=>{ if(gv('d:'+(wi+1)+':'+s.day,false)){ sd++; kd+=s.km; } }); });
+  return [sd,kd];
 }
 
-/* ---------- render ---------- */
 function renderStrip(){
   const el = document.getElementById('strip'); el.innerHTML='';
   const curReal = detectWeek();
   DATA.weeks.forEach((w,wi)=>{
     const p=document.createElement('div'); p.className='pill';
-    const done = weekSessDone(wi)===5;
     if(w.n===cur){ p.classList.add('on'); p.style.background=w.color; }
-    if(done) p.classList.add('done');
+    if(weekDoneCount(wi)===5) p.classList.add('done');
     if(w.n===curReal) p.classList.add('cur');
-    p.innerHTML = w.n + "<small>"+w.phase.split(' ')[0].toUpperCase().slice(0,5)+"</small>";
+    const tag = (w.n===N_WEEKS)?'RACE':w.phase.split(' ')[0].toUpperCase().slice(0,5);
+    p.innerHTML = w.n + "<small>"+tag+"</small>";
     p.onclick=()=>{ cur=w.n; render(); };
     el.appendChild(p);
   });
-  const r=document.createElement('div'); r.className='pill race';
-  if(cur===17){ r.classList.add('on'); r.style.background=DATA.race.color; }
-  if(gv('d:17:RACE',false)) r.classList.add('done');
-  r.innerHTML="RACE";
-  r.onclick=()=>{ cur=17; render(); };
-  el.appendChild(r);
-  // scroll active into view
   const active = el.querySelector('.on'); if(active) active.scrollIntoView({inline:'center',block:'nearest'});
 }
 
 function renderProgress(){
-  const d=totalDone(); const pct=Math.round(d/TOTAL_SESS*100);
+  const [sd,kd]=totals();
+  const pct=Math.round(kd/KM_TOTAL*100);
   document.getElementById('progBar').style.width=pct+'%';
-  document.getElementById('progTxt').textContent=d+' of '+TOTAL_SESS+' sessions';
+  document.getElementById('progTxt').textContent=fmtKm(kd)+' of '+fmtKm(KM_TOTAL)+' km · '+sd+' of '+TOTAL_SESS+' sessions';
   document.getElementById('progPct').textContent=pct+'%';
-  // countdown
   const now=new Date(); const days=Math.ceil((RACE_DATE-now)/86400000);
   const cN=document.getElementById('countN'), cL=document.getElementById('countL');
   if(days<0){ cN.textContent='🏅'; cL.textContent='finished'; }
@@ -298,28 +290,48 @@ function renderProgress(){
 }
 
 function feelChips(id){
-  const cur=gv(id+':feel','');
+  const c=gv(id+':feel','');
   return "<div class='feels'>"+["Tough","Solid","Great"].map(f=>
-    "<div class='feel"+(cur===f?' on':'')+"' data-f='"+f+"' data-id='"+id+"'>"+f+"</div>").join('')+"</div>";
+    "<div class='feel"+(c===f?' on':'')+"' data-f='"+f+"' data-id='"+id+"'>"+f+"</div>").join('')+"</div>";
 }
 
 function render(){
-  document.documentElement.style.setProperty('--accent', cur===17?DATA.race.color:DATA.weeks[cur-1].color);
-  const main=document.getElementById('main');
-  main.innerHTML = (cur===17)? renderRace() : renderWeek(cur-1);
+  document.documentElement.style.setProperty('--accent', DATA.weeks[cur-1].color);
+  document.getElementById('main').innerHTML = renderWeek(cur-1);
   bind();
   renderStrip(); renderProgress();
-  main.scrollIntoView({block:'start'});
   window.scrollTo({top:0,behavior:'instant'});
+}
+
+function raceExtras(){
+  const r=DATA.race;
+  const splits=r.splits.map(s=>"<div class='r'><span>"+s[0]+"</span><span class='v'>"+s[1]+"</span></div>").join('');
+  const checks=r.checklist.map((c,i)=>{
+    const id='rc:'+i; const on=gv(id,false);
+    return "<div class='hab"+(on?' on':'')+"' data-hab='"+id+"'><span class='hb'>"+CHK+"</span>"+c+"</div>";
+  }).join('');
+  return "<div class='racebox'>"+
+    "<div class='sec-cap'>RACE PLAN · "+r.title.toUpperCase()+"</div>"+
+    "<div class='rg'>"+
+      "<div class='r'><span class='k'>Goal pace</span><span class='v gold'>"+r.goalPace+"</span></div>"+
+      "<div class='r'><span class='k'>Target</span><span class='v'>"+r.target+"</span></div>"+
+      "<div class='r'><span class='k'>Margin</span><span class='v'>"+r.sub+"</span></div>"+
+    "</div>"+
+    "<div class='sec-cap'>PACE BANK · EVEN 5:20/km</div>"+
+    "<div class='splits'>"+splits+"</div>"+
+    "<div class='sec-cap'>RACE-MORNING CHECKLIST</div>"+
+    "<div class='habits' style='border:none;background:none;padding:0;flex-direction:column;gap:11px'>"+checks+"</div>"+
+  "</div>";
 }
 
 function renderWeek(wi){
   const w=DATA.weeks[wi];
-  const done=weekSessDone(wi);
+  const done=weekDoneCount(wi);
+  const [kd,kp]=weekKm(wi);
   let rows='';
   w.sessions.forEach(s=>{
-    const id='d:'+(wi+1)+':'+s.day;            // done key
-    const nid='n:'+(wi+1)+':'+s.day;           // note key base
+    const id='d:'+(wi+1)+':'+s.day;
+    const nid='n:'+(wi+1)+':'+s.day;
     const isDone=gv(id,false);
     const note=gv(nid+':note',''); const feel=gv(nid+':feel','');
     const has=(note&&note.length)||feel;
@@ -327,7 +339,8 @@ function renderWeek(wi){
     "<div class='ses"+(isDone?' done':'')+"' data-row='"+id+"'>"+
       "<div class='cbx' data-done='"+id+"'>"+CHK+"</div>"+
       "<div class='sb'>"+
-        "<div class='sb-hd'><span class='day'>"+s.day+"</span><span class='stype'>"+s.type+"</span></div>"+
+        "<div class='sb-hd'><span class='day'>"+s.day+"</span><span class='stype'>"+s.type+"</span>"+
+          "<span class='skm'>"+fmtKm(s.km)+" km</span></div>"+
         "<div class='work'>"+emph(s.work)+"</div>"+
         "<button class='logbtn"+(has?' has':'')+"' data-log='"+nid+"'><span class='dot'></span>"+(has?'Edit log':'Log run')+"</button>"+
         "<div class='logwrap' id='lw-"+nid+"'>"+
@@ -343,6 +356,7 @@ function renderWeek(wi){
     return "<div class='hab"+(on?' on':'')+"' data-hab='"+hid+"'><span class='hb'>"+CHK+"</span>"+h+"</div>";
   }).join('');
   const wnoteId='wn:'+(wi+1);
+  const isRaceWeek = (w.n===N_WEEKS);
   return ""+
   "<div class='wk'>"+
     "<div class='wk-hd'>"+
@@ -350,62 +364,32 @@ function renderWeek(wi){
         "<div><div class='wlabel'>WEEK</div><div class='wnum'>"+String(w.n).padStart(2,'0')+"</div></div>"+
         "<div class='hd-r'><span class='phase'>"+w.phase.toUpperCase()+"</span>"+
           "<div class='drange'>"+w.dates+"</div>"+
-          "<div class='totbig'><b>"+w.total.split(' ')[0]+"</b> <span>km</span></div></div>"+
+          "<div class='totbig'><b>"+w.total+"</b> <span>km</span></div></div>"+
       "</div>"+
-      "<div class='wk-meta'><span class='donecount'>"+done+"/5 done</span>"+
-        "<div class='mini'><i style='width:"+(done/5*100)+"%'></i></div></div>"+
+      "<div class='wk-meta'><span class='donecount'>"+done+"/5 · "+fmtKm(kd)+" / "+fmtKm(kp)+" km</span>"+
+        "<div class='mini'><i style='width:"+(kp?kd/kp*100:0)+"%'></i></div></div>"+
     "</div>"+
     rows+
     "<div class='coachnote'>"+w.note+"</div>"+
+    (isRaceWeek? raceExtras() : "")+
     "<div class='habits'>"+habits+"</div>"+
-    "<div class='wnote'><div class='cap'>WEEK REFLECTION</div>"+
-      "<textarea data-note='"+wnoteId+"' placeholder='Overall: how was the week? Niggles, wins, what to adjust…'>"+
+    "<div class='wnote'><div class='cap'>"+(isRaceWeek?"RACE NOTES":"WEEK REFLECTION")+"</div>"+
+      "<textarea data-note='"+wnoteId+"' placeholder='"+(isRaceWeek?"Splits, how it felt, what to do differently…":"Overall: how was the week? Niggles, wins, what to adjust…")+"'>"+
         gv(wnoteId+':note','').replace(/</g,'&lt;')+"</textarea></div>"+
   "</div>";
 }
 
-function renderRace(){
-  const r=DATA.race; const done=gv('d:17:RACE',false);
-  const splits=r.splits.map(s=>"<div class='r'><span>"+s[0]+"</span><span class='v'>"+s[1]+"</span></div>").join('');
-  const checks=r.checklist.map((c,i)=>{
-    const id='rc:'+i; const on=gv(id,false);
-    return "<div class='hab"+(on?' on':'')+"' data-hab='"+id+"' style='--accent:"+DATA.race.gold+"'><span class='hb' style='border-color:"+r.color+";"+(on?'background:'+r.color+';':'')+"'>"+CHK+"</span>"+c+"</div>";
-  }).join('');
-  return ""+
-  "<div class='wk'>"+
-    "<div class='wk-hd' style='border-color:"+r.color+"'>"+
-      "<div class='row1'>"+
-        "<div><div class='wlabel' style='color:"+DATA.race.color+"'>RACE</div><div class='wnum' style='color:"+r.color+"'>42.2</div></div>"+
-        "<div class='hd-r'><span class='phase' style='background:#C99A2E;color:#1a1a1a'>RACE DAY</span>"+
-          "<div class='drange'>"+r.date+"</div>"+
-          "<div class='stype' style='margin-top:3px'>"+r.title+"</div></div>"+
-      "</div>"+
-      "<div class='wk-meta'><div class='cbx' data-done='d:17:RACE' style='border-color:"+r.color+";"+(done?'background:'+r.color+';':'')+"'>"+CHK+"</div>"+
-        "<span class='donecount'>"+(done?'Finished — chapeau! 🎉':'Mark done after the race')+"</span></div>"+
-    "</div>"+
-    "<div class='racebox'>"+
-      "<div class='rg'>"+
-        "<div class='r'><span class='k'>Goal pace</span><span class='v gold'>"+r.goalPace+"</span></div>"+
-        "<div class='r'><span class='k'>Target</span><span class='v'>"+r.target+"</span></div>"+
-        "<div class='r'><span class='k'>@5:20 finish</span><span class='v'>"+r.est+"</span></div>"+
-      "</div>"+
-      "<div class='sec-cap'>PACE BANK · EVEN 5:20/km</div>"+
-      "<div class='splits'>"+splits+"</div>"+
-      "<div class='sec-cap'>RACE-MORNING CHECKLIST</div>"+
-      "<div class='habits' style='border:none;background:none;padding:0;flex-direction:column;gap:11px'>"+checks+"</div>"+
-      "<div class='wnote' style='border:none;padding:14px 0 0'><div class='cap'>RACE NOTES</div>"+
-        "<textarea data-note='wn:17' placeholder='Splits, how it felt, what to do differently…'>"+gv('wn:17:note','').replace(/</g,'&lt;')+"</textarea></div>"+
-    "</div>"+
-  "</div>";
-}
-
-/* ---------- interactions ---------- */
 function bind(){
   document.querySelectorAll('[data-done]').forEach(el=>{
     el.onclick=()=>{ const k=el.dataset.done; const v=!gv(k,false); sv(k,v);
       const row=el.closest('.ses'); if(row) row.classList.toggle('done',v);
-      el.style.background=v?getComputedStyle(document.documentElement).getPropertyValue('--accent'):'';
-      if(k==='d:17:RACE'){ render(); } else { renderStrip(); renderProgress(); }
+      // refresh week meta + global totals without full rerender
+      const [kd,kp]=weekKm(cur-1); const done=weekDoneCount(cur-1);
+      const meta=document.querySelector('.wk-meta .donecount');
+      if(meta) meta.textContent=done+"/5 · "+fmtKm(kd)+" / "+fmtKm(kp)+" km";
+      const mini=document.querySelector('.wk-meta .mini i');
+      if(mini) mini.style.width=(kp?kd/kp*100:0)+"%";
+      renderStrip(); renderProgress();
     };
   });
   document.querySelectorAll('[data-log]').forEach(b=>{
@@ -413,7 +397,7 @@ function bind(){
   });
   document.querySelectorAll('.feel').forEach(f=>{
     f.onclick=()=>{ const id=f.dataset.id; const val=f.dataset.f;
-      const cur=gv(id+':feel',''); const nv=cur===val?'':val; sv(id+':feel',nv);
+      const c=gv(id+':feel',''); const nv=c===val?'':val; sv(id+':feel',nv);
       f.parentElement.querySelectorAll('.feel').forEach(x=>x.classList.remove('on'));
       if(nv) f.classList.add('on');
       markLog(id);
@@ -435,20 +419,18 @@ function markLog(nid){
   b.childNodes[1].nodeValue = has?'Edit log':'Log run';
 }
 
-/* swipe */
 let tsX=0,tsY=0;
 document.getElementById('main').addEventListener('touchstart',e=>{tsX=e.touches[0].clientX;tsY=e.touches[0].clientY;},{passive:true});
 document.getElementById('main').addEventListener('touchend',e=>{
   const dx=e.changedTouches[0].clientX-tsX, dy=e.changedTouches[0].clientY-tsY;
   if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.6){
-    if(dx<0 && cur<17) cur++; else if(dx>0 && cur>1) cur--; render();
+    if(dx<0 && cur<N_WEEKS) cur++; else if(dx>0 && cur>1) cur--; render();
   }
 },{passive:true});
 
 document.getElementById('prev').onclick=()=>{ if(cur>1){cur--;render();} };
-document.getElementById('next').onclick=()=>{ if(cur<17){cur++;render();} };
+document.getElementById('next').onclick=()=>{ if(cur<N_WEEKS){cur++;render();} };
 
-/* sheets */
 function openSheet(id){ document.getElementById('scrim').classList.add('open'); document.getElementById(id).classList.add('open'); }
 function closeSheets(){ document.getElementById('scrim').classList.remove('open');
   document.querySelectorAll('.sheet').forEach(s=>s.classList.remove('open')); }
@@ -456,13 +438,11 @@ document.getElementById('scrim').onclick=closeSheets;
 document.getElementById('keyBtn').onclick=()=>openSheet('keySheet');
 document.getElementById('backupBtn').onclick=()=>openSheet('backupSheet');
 
-/* key sheet content */
 document.getElementById('kPaces').innerHTML = DATA.paces.map(p=>
   "<div class='krow'><span>"+p[0]+"</span><span class='v'>"+p[1]+"</span></div>").join('');
 document.getElementById('kPhases').innerHTML = DATA.phases.map(p=>
   "<div class='lrow'><span class='sw' style='background:"+p[1]+"'></span>"+p[0]+"</div>").join('');
 
-/* backup */
 document.getElementById('exportBtn').onclick=()=>{
   const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});
   const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
@@ -471,14 +451,15 @@ document.getElementById('exportBtn').onclick=()=>{
 document.getElementById('importBtn').onclick=()=>document.getElementById('importFile').click();
 document.getElementById('importFile').onchange=(e)=>{
   const f=e.target.files[0]; if(!f) return; const rd=new FileReader();
-  rd.onload=()=>{ try{ const obj=JSON.parse(rd.result); state=obj; persist(); closeSheets(); render(); alert('Log restored.'); }
+  rd.onload=()=>{ try{ const obj=JSON.parse(rd.result); state=obj;
+      if(state['d:17:RACE']){ state['d:17:SUN']=true; delete state['d:17:RACE']; }
+      persist(); closeSheets(); render(); alert('Log restored.'); }
     catch(err){ alert('Could not read that file.'); } };
   rd.readAsText(f);
 };
 document.getElementById('resetBtn').onclick=(e)=>{ e.preventDefault();
   if(confirm('Clear all ticks and notes on this phone? This cannot be undone.')){ state={}; persist(); closeSheets(); render(); } };
 
-/* sticky strip offset under header */
 function setStripTop(){ document.documentElement.style.setProperty('--strip-top', document.querySelector('header').offsetHeight+'px'); }
 window.addEventListener('resize',setStripTop); setStripTop();
 
